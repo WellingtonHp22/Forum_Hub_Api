@@ -453,10 +453,7 @@ Este projeto foi desenvolvido como parte do programa **Oracle Next Education (ON
 
 ## 👨‍💻 Autor
 
-**Wellington Oliveira**
-- 📧 Email: [seu.email@exemplo.com](mailto:seu.email@exemplo.com)
-- 💼 LinkedIn: [Seu Perfil](https://linkedin.com/in/seu-perfil)
-- 🐙 GitHub: [@seu-usuario](https://github.com/seu-usuario)
+**Wellington Santos**
 
 ---
 
